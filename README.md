@@ -12,7 +12,7 @@ It runs [dify-hardening-check](https://github.com/munimtechnologies/dify-hardeni
 - **Secret values are never printed**, in the summary, the client reports, the tickets or the JSON. Only setting names such as `DB_PASSWORD` appear.
 - Standard library Python 3, no install. Apache-2.0.
 
-Made with AI agents for MV2 of Munim, Inc. Check data: the two checkers' own data dates (17 November 2026 for 0.1.3), shown at the top of every summary.
+Made with AI agents for MV2 of Munim, Inc. Check data: the two checkers' own data dates (Open WebUI: 26 November 2026, up to 0.13.5; Dify: 18 November 2026, up to 1.20.0), shown at the top of every summary.
 
 ## Quick start
 
@@ -111,6 +111,6 @@ npx skills add munimtechnologies/ai-fleet-check
 python3 -m unittest -v test_fleet_check.py
 ```
 
-`dify_hardening_check.py` and `owui_hardening_check.py` are copies of the 0.1.3 releases of the two checkers (same licence), kept here so the tool works after one clone.
+`owui_hardening_check.py` and `dify_hardening_check.py` are copies of the openwebui-hardening-check 0.1.5 and dify-hardening-check 0.1.4 releases (same licence), kept here so the tool works after one clone.
 
 Apache-2.0 licensed. Dify is a trademark of LangGenius, Inc.; Open WebUI is a trademark of its owners. This project isn't affiliated with or endorsed by either.
